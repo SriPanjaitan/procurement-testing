@@ -172,9 +172,3 @@ This portfolio can be expanded with the following supporting files:
 * Cross-team Collaboration
 
 ---
-
-## Contact
-
-**Sri Hartati**
-QA / Software Testing / Release Validation Portfolio
-LinkedIn: *add-your-linkedin-link*
